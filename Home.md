@@ -19,6 +19,8 @@ Telegram Mini App для отслеживания полезных привыч�
 - [Evaluation](Evaluation) — оценка идей экспертами и выбор победителя
 - [Concept](Concept) — концепция, устав, классификация, экономика
 - [Stakeholders](Stakeholders) — реестр заинтересованных сторон
+- [Team](Team) — команда, RACI-матрица, должностные инструкции
+- [Development](Development) — процесс разработки, Scrum, Kanban
 
 ## Эксперты
 
