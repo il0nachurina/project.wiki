@@ -21,6 +21,10 @@ Telegram Mini App для отслеживания полезных привыч�
 - [Stakeholders](Stakeholders) — реестр заинтересованных сторон
 - [Team](Team) — команда, RACI-матрица, должностные инструкции
 - [Development](Development) — процесс разработки, Scrum, Kanban
+- [Requirements](Requirements) — функциональные требования и сценарии
+- [Non-functional-requirements](Non-functional-requirements) — нефункциональные требования
+- [Architecture](Architecture) — архитектура (HLD)
+- [WBS](WBS) — структурная декомпозиция и бэклог
 
 ## Эксперты
 
