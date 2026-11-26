@@ -153,3 +153,22 @@ $$T=13+2=15 \text{ рабочих дней}$$
 В ходе лабораторной работы выполнена оценка трудозатрат методами Planning Poker и PERT, определены длительности и зависимости задач, рассчитан критический путь, сформировано календарное расписание и выполнено распределение задач по спринтам.
 
 Реализованы три функции приложения и проведена сверка плановых и приблизительных фактических трудозатрат.
+
+
+## 8. Ссылки на материалы проекта
+
+- [GitHub Project](https://github.com/il0nachurina/project/projects)
+- [Список задач](https://github.com/il0nachurina/project/issues)
+- [Майлстоуны](https://github.com/il0nachurina/project/milestones)
+
+### Задачи критического пути
+
+- [#9 Хранение дат выполнения](https://github.com/il0nachurina/project/issues/9)
+- [#6 Недельная статистика](https://github.com/il0nachurina/project/issues/6)
+- [#10 Ручное тестирование](https://github.com/il0nachurina/project/issues/10)
+- [#11 Проверка на устройствах](https://github.com/il0nachurina/project/issues/11)
+- [#12 Бот-сервер](https://github.com/il0nachurina/project/issues/12)
+- [#13 База SQLite](https://github.com/il0nachurina/project/issues/13)
+- [#14 Отправка напоминаний](https://github.com/il0nachurina/project/issues/14)
+- [#16 Хостинг](https://github.com/il0nachurina/project/issues/16)
+
