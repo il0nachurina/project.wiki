@@ -157,9 +157,11 @@ $$T=13+2=15 \text{ рабочих дней}$$
 
 ## 8. Ссылки на материалы проекта
 
-- [GitHub Project](https://github.com/il0nachurina/project/projects)
+- [GitHub Project — Хабит Kanban](https://github.com/users/il0nachurina/projects/3)
 - [Список задач](https://github.com/il0nachurina/project/issues)
 - [Майлстоуны](https://github.com/il0nachurina/project/milestones)
+- [Road Map — календарный план проекта](https://github.com/users/il0nachurina/projects/3/views/6)
+
 
 ### Задачи критического пути
 
