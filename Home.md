@@ -25,6 +25,7 @@ Telegram Mini App для отслеживания полезных привыч�
 - [Non-functional-requirements](Non-functional-requirements) — нефункциональные требования
 - [Architecture](Architecture) — архитектура (HLD)
 - [WBS](WBS) — структурная декомпозиция и бэклог
+- [Estimation — оценка задач и расписание проекта](Estimation)
 
 ## Эксперты
 
